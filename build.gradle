@@ -13,8 +13,9 @@ minecraft {
 }
 
 repositories {
-    maven { url = 'https://spongepowered.org' }
+    maven { url = 'https://repo.' + 'spongepowered.org/repository/maven-public/' }
 }
+
 
 dependencies {
     minecraft 'net.minecraftforge:forge:1.20.1-47.4.28'
